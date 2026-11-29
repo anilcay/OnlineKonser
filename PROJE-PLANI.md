@@ -18,11 +18,11 @@
 
 ## İlk festival programı
 
-İlk hedef iki grup ve iki solo sanatçıdan oluşan özgün bir festival kadrosu. Her sanatçı için yapay zekâ desteğiyle bir özgün aday parça hazırlanıp kataloğa alınmadan önce proje sahibinin değerlendirmesine sunulacak. Önceki Creative Commons deneme kataloğu yaklaşımı kapatıldı. Yönetici, onaylanan MP3 veya OGG kayıtlarını sanatçı, parça ve kullanım bilgileriyle kataloğa ekleyecek.
+Festival kadrosu için hedef iki grup ve iki solo sanatçı. İlk grup [Kronik Efkâr](assets/kronik-efkar/GRUP.md). Slow rock çalan grubun 20–30 yaş aralığında bir solisti, iki gitaristi ve bir bateristi var. Tablodaki diğer üç sanatçı gelecekte değerlendirilecek adaylar. Her sanatçı için yapay zekâ desteğiyle bir özgün aday parça hazırlanıp kataloğa alınmadan önce proje sahibinin değerlendirmesine sunulacak. Önceki Creative Commons deneme kataloğu yaklaşımı kapatıldı. Yönetici, onaylanan MP3 veya OGG kayıtlarını sanatçı, parça ve kullanım bilgileriyle kataloğa ekleyecek.
 
 | Sanatçı (çalışma adı) | Aday parça (çalışma adı) | Düzenleme ve sahne önerisi |
 | --- | --- | --- |
-| Kıyı Devresi, elektro-rock dörtlüsü | İskele Işıkları | 112 BPM. Kısık elektrogitarla açılır, canlı davul ve analog bas girer. Son nakaratta iki gitar ayrı melodiler çalar. Solist ilk nakarat öncesinde mikrofonu sahne ışığına kaldırır. |
+| Kronik Efkâr, slow rock dörtlüsü | Balkonda Kalan Işık | 74 BPM. Vokale solo gitar, ritim gitar ve davul eşlik eder. |
 | Paslı Yelken, Anadolu saykodelik üçlüsü | Rüzgâr Tersine | Elektrik bağlama, bendir ve fuzz bas. 9/8 ritim 2+2+2+3 bölünür. Bağlama ve bendir düeti öncesinde grup ritmi alkışla seyirciye gösterir. |
 | Aylin Kora, alternatif R&B solo | Geceye Bir Oda | 84 BPM. Rhodes, yumuşak sub bas ve efektsiz ana vokal. İlk dize tek beyaz spot altında söylenir. Finalde üç kat geri vokal duyulur. |
 | Aras İmge, akustik indie solo | Sokak Uyumadan | 96 BPM. Parmakla çalınan gitar, döngü pedalına kaydedilen ritim ve armonika. Son nakarattan önce sanatçı gitarın gövdesine iki kez vurur. Kapanış yalnız gitar ve vokalle yapılır. |
